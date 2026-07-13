@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <!-- SEO Meta Tags -->
+  <title>Fragua | Creación y Producción Integral de Exposiciones</title>
+  <meta name="description" content="Estudio dedicado a la curaduría, museografía y producción de exposiciones de arte. Transformamos lo abstracto en espacio, estructura y experiencia.">
+  <meta name="keywords" content="fragua, curaduría, museografía, producción, exposiciones, arte, galería, diseño expositivo">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header id="site-header" class="header">
+    <div class="header-container">
+      <a href="#" class="logo-link" id="header-logo">
+        <img src="assets/logo.png" alt="FRAGUA" class="logo-img">
+      </a>
+      <div class="header-mark" id="header-graphic-mark" aria-hidden="true">
+        <img src="assets/emblem.png" alt="Fragua Emblem" class="emblem-img">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Immersive Slideshow Section -->
+    <section id="hero" class="hero-section" aria-label="Galería de introducción">
+      <div class="slideshow-container" id="slideshow">
+        <div class="slide active" style="background-image: url('assets/original_gallery_1.jpg');"></div>
+        <div class="slide" style="background-image: url('assets/hero_gallery_1.jpg');"></div>
+        <div class="slide" style="background-image: url('assets/original_gallery_2.png');"></div>
+        <div class="slide" style="background-image: url('assets/original_gallery_3.jpg');"></div>
+        <div class="slide" style="background-image: url('assets/hero_gallery_3.jpg');"></div>
+      </div>
+      
+      <!-- Overlay controls and text -->
+      <div class="hero-content">
+        <h1 class="hero-title animate-text-reveal">Donde el arte toma forma</h1>
+      </div>
+      
+      <div class="slideshow-controls">
+        <button class="slide-nav-btn prev" id="prev-slide" aria-label="Diapositiva anterior">&#x27F5;</button>
+        <div class="slide-counter" id="slide-counter">1/5</div>
+        <button class="slide-nav-btn next" id="next-slide" aria-label="Siguiente diapositiva">&#x27F6;</button>
+      </div>
+
+      <!-- Scroll Indicator Arrow -->
+      <a href="#about" class="scroll-indicator" aria-label="Desplazarse hacia abajo">
+        <span class="scroll-arrow">&#x2193;</span>
+      </a>
+    </section>
+
+    <!-- Definition & About Section -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="section-container">
+        <div class="definition-card">
+          <div class="definition-header">
+            <span class="def-word">Fragua</span>
+            <span class="def-etymology">Del lat. <em>fabrĭca</em>.</span>
+          </div>
+          <div class="definition-text">
+            <p class="def-meaning">
+              Lugar donde se forjan metales. Sitio o proceso en que algo se forma, se trabaja, se concreta.
+            </p>
+            <p class="def-description">
+              Fragua toma su nombre de esa idea de transformación: de convertir lo abstracto en materia, lo disperso en estructura, lo intangible en experiencia.
+            </p>
+            <p class="def-about">
+              Somos un estudio dedicado a la creación integral de exposiciones. Curamos, diseñamos y producimos proyectos expositivos que buscan generar sentido y conexión.
+            </p>
+            <p class="def-mission">
+              Cada exposición es, para nosotros, un proceso de elaboración cuidadosa. Una fragua en la que discursos, obras, espacios y públicos se articulan para construir algo más que una muestra: una experiencia que se vive, se piensa y se recuerda.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services / Pillars Section -->
+    <section id="services" class="services-section">
+      <div class="section-container">
+        <div class="services-grid">
+          <!-- Curaduría -->
+          <div class="service-card scroll-reveal">
+            <div class="card-num">01</div>
+            <h3 class="service-title">Curaduría</h3>
+            <p class="service-desc">
+              Desarrollamos conceptos curatoriales sólidos y sensibles, articulando discursos, obras y contextos. Creamos narrativas que dan sentido a cada exposición y guían su experiencia.
+            </p>
+          </div>
+          
+          <!-- Museografía -->
+          <div class="service-card scroll-reveal">
+            <div class="card-num">02</div>
+            <h3 class="service-title">Museografía</h3>
+            <p class="service-desc">
+              Diseñamos espacios expositivos que potencian el contenido, respetan las obras y favorecen la relación con el público. Cada decisión espacial responde al relato curatorial.
+            </p>
+          </div>
+          
+          <!-- Producción -->
+          <div class="service-card scroll-reveal">
+            <div class="card-num">03</div>
+            <h3 class="service-title">Producción</h3>
+            <p class="service-desc">
+              Coordinamos y ejecutamos todas las etapas necesarias para llevar una exposición a cabo. Supervisamos montaje, logística y recursos, asegurando que cada proyecto se realice con precisión y cuidado.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Split Section -->
+    <section id="contact" class="contact-section">
+      <div class="contact-grid">
+        <!-- Left Side: Custom Image -->
+        <div class="contact-image-container scroll-reveal" style="background-image: url('assets/original_contact.png');" aria-label="Detalle de exposición original de Fragua">
+        </div>
+        
+        <!-- Right Side: Contact Form -->
+        <div class="contact-form-container scroll-reveal">
+          <div class="form-wrapper">
+            <h2 class="form-title">Contáctanos</h2>
+            <p class="form-subtitle">
+              Ya seas artista, institución gubernamental, galería, o simplemente amante del arte, nos encantaría saber de ti.
+            </p>
+            
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="form-firstname" class="form-label">Nombre</label>
+                <input type="text" id="form-firstname" name="firstname" class="form-input" autocomplete="given-name" required>
+                <span class="error-msg">Por favor ingresa tu nombre</span>
+              </div>
+              
+              <div class="form-group">
+                <label for="form-lastname" class="form-label">Apellido</label>
+                <input type="text" id="form-lastname" name="lastname" class="form-input" autocomplete="family-name" required>
+                <span class="error-msg">Por favor ingresa tu apellido</span>
+              </div>
+              
+              <div class="form-group">
+                <label for="form-email" class="form-label">Email</label>
+                <input type="email" id="form-email" name="email" class="form-input" autocomplete="email" required>
+                <span class="error-msg">Por favor ingresa un correo electrónico válido</span>
+              </div>
+              
+              <button type="submit" class="submit-btn" id="submit-btn">
+                <span class="btn-text">Submit</span>
+              </button>
+            </form>
+            
+            <div id="form-success" class="form-success-msg" aria-live="polite">
+              <p>¡Gracias por tu mensaje!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="site-footer" class="footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <div class="footer-logo">
+          <img src="assets/logo.png" alt="FRAGUA" class="logo-img">
+        </div>
+      </div>
+      <div class="footer-center">
+        <p class="footer-email">
+          <a href="mailto:hola@fragua.art" class="footer-link">hola@fragua.art</a>
+        </p>
+        <p class="footer-social">
+          <a href="https://www.instagram.com/fragua.art/" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a>
+        </p>
+        <p class="footer-copy">Fragua 2026. Reservados todos los derechos</p>
+      </div>
+      <div class="footer-right">
+        <div class="footer-mark" aria-hidden="true">
+          <img src="assets/emblem.png" alt="Fragua Emblem" class="emblem-img">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="index.js"></script>
+</body>
+</html>
